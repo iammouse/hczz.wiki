@@ -7,20 +7,18 @@
 id|主键|
 
 ##返回结果：
-	{
-		"data": {
-			"id": "87D941C9331548279A7757A0D03E7798", 
-			"sfgz": null, 
-			"workflowName": "流程1", 
-			"approvalType": "本单位", 
-			"approvalUnit": null, 
-			"approvalRole": "20160120115843,20160128105423", 
-			"workflowRank": 1, 
-			"createTime": null, 
-			"status": "0", 
-			"statuschangeTime": null, 
-			"xcsd": "5"
-		}, 
-		"resultMsg": null, 
-		"resultCode": "0"
-	}
+		{
+			"data": {
+				"id": "38E70AE86921403D981AAA31A08DB937",
+				"xm": "xiehongming",
+				"sfz": "3508345400323432423",
+				"sj": "13934300033",
+				"status": "1",
+				"createdate": 1469721600000,
+				"createor": "admin",
+				"updatedate": null,
+				"updateor": null
+			},
+			"resultMsg": null,
+			"resultCode": "0"
+		}
