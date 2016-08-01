@@ -9,5 +9,6 @@
 
 * [新增/更新接口](hmd_save)
 * [删除接口](hmd_delete)
-* [查询列表接口](hmd_listForPage)
+* [查询分页列表接口](hmd_listForPage)
 * [根据ID获取对象接口](hmd_getEntityById)
+* [精确查询列表接口](hmd_findEntityList)
